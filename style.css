@@ -1,0 +1,25 @@
+/* White page background */
+body {
+    margin: 0;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Smooth animation for size change */
+#logo {
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+/* Small size */
+.small {
+    transform: scale(1);
+}
+
+/* Large size */
+.large {
+    transform: scale(2);
+}
